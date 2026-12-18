@@ -1,0 +1,754 @@
+% =====================================================================
+%  PLAN DE MARKETING - HANKANTI: PASANKALLA SABORIZADA (EMPRENDIMIENTO REAL)
+%  Compilar con pdfLaTeX. Imágenes en la misma carpeta:
+%  logo.png, producto.png, envase_diagrama.png
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parskip}{4pt}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{needspace}
+
+\definecolor{borgona}{HTML}{641D2B}
+\definecolor{dorado}{HTML}{C58A38}
+\definecolor{marfil}{HTML}{F3E8D5}
+\definecolor{marron}{HTML}{35191B}
+\definecolor{verdeF}{HTML}{E4EEDF}
+\definecolor{rojoD}{HTML}{F6E0E0}
+\definecolor{azulO}{HTML}{E0EAF4}
+\definecolor{amarA}{HTML}{FBEFD9}
+
+\titleformat{\section}{\Large\bfseries\color{borgona}}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{marron}}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\setlength{\cftsecnumwidth}{2em}
+\setlength{\cftsubsecnumwidth}{2.8em}
+\renewcommand{\cfttoctitlefont}{\Large\bfseries\color{borgona}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{borgona}Hankanti -- Pasankalla saborizada}
+\fancyhead[R]{\small\color{marron}Plan de marketing}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\captionsetup{font=small,labelfont={bf,color=borgona}}
+\setlist{itemsep=2pt,topsep=3pt}
+
+\begin{document}
+
+% ============================ PORTADA ================================
+\begin{titlepage}
+\centering
+{\Large\bfseries UNIVERSIDAD NACIONAL DEL ALTIPLANO -- PUNO\par}
+\vspace{4pt}
+{\large Facultad de Ingeniería Estadística e Informática\par}
+\vspace{1cm}
+\includegraphics[width=0.48\textwidth]{logo.png}\par
+\vspace{0.8cm}
+{\color{borgona}\rule{0.8\textwidth}{1pt}\par}
+\vspace{8pt}
+{\LARGE\bfseries\color{borgona} PLAN DE MARKETING\par}
+\vspace{6pt}
+{\Large Emprendimiento Hankanti: pasankalla saborizada\\ en la ciudad de Puno\par}
+\vspace{6pt}
+{\large Trabajo final de la unidad\par}
+\vspace{8pt}
+{\color{borgona}\rule{0.8\textwidth}{1pt}\par}
+\vspace{1cm}
+{\large \textbf{Curso:} Marketing\par}
+\vspace{4pt}
+{\large \textbf{Docente:} Yucra Quispe Roger\par}
+\vspace{0.8cm}
+{\large\bfseries Integrantes\par}
+\vspace{4pt}
+{\large Rodrigo Claudio Rosas Tuni\par}
+{\large David León Callohuanca Condori\par}
+\vfill
+{\large Puno, diciembre de 2026\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% =====================================================================
+\section*{Introducción}
+\addcontentsline{toc}{section}{Introducción}
+
+Este informe presenta el plan de marketing de Hankanti, un emprendimiento real que inician dos estudiantes de la Universidad Nacional del Altiplano. Hankanti vende pasankalla saborizada: el maíz gigante reventado y dulce de la zona del lago Titicaca, presentado en bolsitas de 40 g, en tres sabores y con marca propia.
+
+La propuesta parte de nuestra situación: poco capital, producción en casa y venta directa. Por eso el envase es una bolsa transparente con doble cierre y stickers impresos en Puno, y el presupuesto total del arranque es de S/~354. El plan cubre los diez puntos pedidos: selección del emprendimiento, descripción, público objetivo, consumidores y competencia, FODA, estrategias FO, DO, FA y DA, estrategias comerciales, estrategias de marketing, 4P y presupuesto. Además incluye escenarios de venta, el cronograma del piloto, los indicadores de control y el lienzo del modelo de negocio.
+
+El piloto se realizará durante ocho semanas, del 7 de diciembre de 2026 al 31 de enero de 2027, justo antes de la Festividad de la Virgen de la Candelaria.
+
+% =====================================================================
+\section{Selección del emprendimiento}
+
+Evaluamos 25 ideas de negocio para Puno con cinco criterios: inversión que podemos cubrir (hasta unos S/~350), venta durante todo el año, originalidad, oportunidad real de venta y facilidad para hacerlo. La pasankalla saborizada obtuvo el mayor puntaje.
+
+\begin{table}[H]
+\centering
+\caption{Las tres ideas mejor evaluadas}
+\footnotesize
+\begin{tabularx}{\textwidth}{L *{6}{>{\centering\arraybackslash}p{1.6cm}}}
+\toprule
+\textbf{Idea} & \textbf{Inversión} & \textbf{Todo el año} & \textbf{Original} & \textbf{Oportu-}\newline\textbf{nidad} & \textbf{Fácil} & \textbf{Puntaje} \\
+\midrule
+\rowcolor{amarA}\textbf{Pasankalla saborizada} & S/~300--350 & Sí & Alta & Alta & Alta & \textbf{8} \\
+Negocio Visible (servicio digital) & S/~50--100 & Sí & Alta & Alta & Media & 7 \\
+Kit de llegada para hostales & S/~150--200 & Sí & Alta & Alta & Media & 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Por qué elegimos la pasankalla saborizada:}
+\begin{itemize}
+  \item Es un producto de la zona: la pasankalla se elabora tradicionalmente en las poblaciones cercanas al lago Titicaca y su nombre viene del aimara \emph{p'asanqalla} (Wikipedia, 2026; Recetario de Cocina, 2026).
+  \item Hoy se vende a granel, casi siempre en un solo sabor dulce y sin marca. Hay espacio para una versión con sabores, porción individual y presentación cuidada.
+  \item Se puede producir en casa: compramos la pasankalla ya reventada y nosotros le damos el sabor, la empacamos y la vendemos.
+  \item Se vende todo el año a estudiantes y, en temporada, a turistas.
+\end{itemize}
+
+% =====================================================================
+\section{Descripción de la empresa y sus principales productos}
+
+\begin{table}[H]
+\centering
+\caption{Datos generales}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.6cm} L}
+\toprule
+Nombre & Hankanti \\
+Significado & \emph{Hank'a} (tostado, en quechua) y \emph{anti} (lo andino): ``tostado andino'' \\
+Eslogan & «Sabor andino, en cada bocado» \\
+Responsables & Rodrigo Claudio Rosas Tuni y David León Callohuanca Condori \\
+Actividad & Elaboración artesanal y venta de pasankalla saborizada \\
+Etapa & Emprendimiento nuevo; piloto del 7 de diciembre de 2026 al 31 de enero de 2027 \\
+Ubicación & Ciudad de Puno; producción en la cocina de uno de los integrantes \\
+Formalización & Venta directa durante el piloto. Si continúa: RUC 10 en el Nuevo RUS, con cuota de S/~20 al mes si las ventas no pasan de S/~5\,000 (Perú Gestiona, 2026a) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Misión.} Ofrecer un snack puneño, rico y económico para el día a día de los estudiantes, dándole una nueva presentación a la pasankalla.
+
+\textbf{Visión.} Ser en 2028 una marca conocida de snacks andinos en Puno y Juliaca, con registro sanitario y venta en bodegas y tiendas turísticas.
+
+\subsection{Productos}
+
+\begin{table}[H]
+\centering
+\caption{Línea de productos}
+\small
+\begin{tabularx}{\textwidth}{p{3.6cm} L p{1.9cm}}
+\toprule
+\textbf{Producto} & \textbf{Descripción} & \textbf{Precio} \\
+\midrule
+Pasankalla de chocolate & Pasankalla bañada en cobertura de chocolate bitter & S/~2.00 \\
+Pasankalla de canela y chancaca & Con miel de chancaca y canela & S/~2.00 \\
+Pasankalla con maní & Con maní tostado y un baño ligero de azúcar & S/~2.00 \\
+Pack de 3 sabores & Una bolsita de cada sabor & S/~5.50 \\
+Pack navideño & Tres sabores con tarjeta y lazo (diciembre) & S/~7.00 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{producto.jpg}
+\caption{Presentación de los tres sabores}
+\end{figure}
+
+\subsection{Proceso de elaboración}
+\begin{enumerate}
+  \item Compra de pasankalla natural (ya reventada) en el mercado.
+  \item Preparación del sabor: cobertura de chocolate derretida, miel de chancaca con canela, o maní tostado con azúcar.
+  \item Mezcla, secado sobre bandejas y enfriado.
+  \item Pesado de 40 g, llenado de la bolsa, sellado térmico y colocación de stickers.
+  \item Producción dos veces por semana, en lotes pequeños, para vender fresco.
+\end{enumerate}
+
+\subsection{Envase}
+
+El envase es simple y barato, pero asegura que el producto llegue cerrado y se conserve crocante.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{envase_diagrama.jpg}
+\caption{Diseño del envase: bolsa transparente con doble cierre y etiquetas}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{Bolsa transparente con zip} de 10 $\times$ 15 cm: se ve el producto y se puede volver a cerrar.
+  \item \textbf{Sellado térmico} sobre el zip, hecho con una selladora manual de 20 cm: si el zip falla, la bolsa igual llega cerrada. El cliente corta por la muesca.
+  \item \textbf{Sello de garantía}: sticker pequeño que cruza la parte superior; si está roto, la bolsa fue abierta.
+  \item \textbf{Sticker frontal} con el logo al centro y una franja de color según el sabor.
+  \item \textbf{Etiqueta posterior} con ingredientes, alérgenos, fecha de elaboración, fecha de consumo, lote y contacto.
+  \item \textbf{Octógonos de advertencia} en la cara frontal, según el sabor (sección 2.4).
+\end{itemize}
+
+\subsection{Etiquetado nutricional y registro sanitario}
+
+Desde el 17 de setiembre de 2021 rigen los parámetros de la segunda fase de la Ley 30021. Un alimento sólido lleva octógono cuando tiene 10 g o más de azúcar, 4 g o más de grasas saturadas o 400 mg o más de sodio por cada 100 g (Indecopi, 2021). Con nuestra receta, así queda cada sabor:
+
+\begin{table}[H]
+\centering
+\caption{Octógonos por sabor}
+\small
+\begin{tabularx}{\textwidth}{p{3.2cm} L p{4.4cm}}
+\toprule
+\textbf{Sabor} & \textbf{Motivo} & \textbf{Octógonos} \\
+\midrule
+Chocolate & Pasankalla dulce y cobertura de chocolate & Alto en azúcar y alto en grasas saturadas \\
+Canela y chancaca & Pasankalla dulce y miel de chancaca & Alto en azúcar \\
+Maní & Pasankalla dulce y baño de azúcar & Alto en azúcar \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ningún sabor lleva sal añadida, por eso no corresponde el octógono de sodio. Los octógonos van impresos en un sticker aparte, en la parte superior derecha de la cara frontal (figura 2), y su costo está dentro del sticker frontal.
+
+\textbf{Registro sanitario.} Los snacks que se venden en envase cerrado y rotulado necesitan registro sanitario de DIGESA (Perú Gestiona, 2026b). Hankanti lo tramitará al terminar el piloto, junto con el RUC, como paso previo para ampliar la venta a más bodegas y tiendas turísticas, tal como se plantea en la visión.
+
+% =====================================================================
+\section{Público objetivo}
+
+\begin{table}[H]
+\centering
+\caption{Segmentos}
+\small
+\begin{tabularx}{\textwidth}{p{3.1cm} p{1.8cm} L}
+\toprule
+\textbf{Segmento} & \textbf{Prioridad} & \textbf{Perfil} \\
+\midrule
+Universitarios de 17 a 25 años & Principal & Estudiantes de la UNA Puno, que tiene alrededor de 17\,600 estudiantes (QS Top Universities, s.~f.). Compran snacks entre clases, buscan algo barato y distinto, y usan WhatsApp, Instagram y TikTok \\
+Familias de Puno & Secundario & Compran dulces y regalos, sobre todo en diciembre (pack navideño) \\
+Turistas & Temporada & La Candelaria 2026 recibió 92\,960 visitantes (RPP, 2026) y la de 2027 será del 30 de enero al 9 de febrero (El Búho, 2026). Buscan productos típicos para comer y regalar \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Variables de segmentación}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.2cm} L}
+\toprule
+Geográfica & Ciudad de Puno: Ciudad Universitaria y centro de la ciudad \\
+Demográfica & 17 a 25 años, ambos sexos, gasto diario de S/~5 a S/~15 \\
+Psicográfica & Les gusta probar cosas nuevas y valoran lo puneño \\
+Conductual & Compran snacks varias veces por semana, por impulso y en grupo \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\needspace{8\baselineskip}
+\section{Análisis de los principales consumidores y de la competencia}
+
+\subsection{Consumidores}
+
+\begin{table}[H]
+\centering
+\caption{Comportamiento del consumidor principal}
+\small
+\begin{tabularx}{\textwidth}{p{3.5cm} L}
+\toprule
+\textbf{Aspecto} & \textbf{Comportamiento} \\
+\midrule
+Momento de compra & Entre clases, a media mañana y al salir de la universidad \\
+Motivo & Antojo dulce, compartir con amigos y probar algo diferente \\
+Precio aceptable & S/~1.50 a S/~2.50 por porción individual \\
+Decisión & Rápida y por impulso; influye ver el producto y que lo recomiende un amigo \\
+Canal & Compra en persona; pedidos por WhatsApp para grupos o regalos \\
+Lealtad & Baja al inicio; se gana con sabor constante y la tarjeta de sellos \\
+Seguimiento & Encuesta a 30 estudiantes y registro diario de ventas por sabor \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Competencia}
+
+\begin{table}[H]
+\centering
+\caption{Competidores}
+\small
+\begin{tabularx}{\textwidth}{p{2.9cm} p{2.2cm} L L}
+\toprule
+\textbf{Competidor} & \textbf{Precio} & \textbf{Fortaleza} & \textbf{Debilidad frente a Hankanti} \\
+\midrule
+Pasankalla tradicional a granel (mercados y ambulantes) & S/~1.00--2.00 & Barata y conocida & Sin marca, un solo sabor, sin datos de elaboración ni cierre \\
+Snacks industriales (papitas, chizitos, galletas) & S/~1.00--2.50 & Marcas conocidas y presentes en todos los kioscos & No son de Puno; muchos llevan octógonos \\
+Canchita o popcorn & S/~2.50--5.00 & Muy popular & Casi no se vende lista en el campus \\
+Dulces de otros estudiantes (queques, gelatinas, alfajores) & S/~1.00--2.50 & Frescos y cercanos & Duran poco y no se llevan con facilidad \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Ventaja competitiva:} es el único snack del campus que combina un producto puneño, sabores nuevos, envase con doble cierre y marca propia, al precio de un snack de kiosco.
+
+\subsection{Lugares de venta}
+
+\begin{table}[H]
+\centering
+\caption{Dónde se venderá}
+\small
+\begin{tabularx}{\textwidth}{p{4.2cm} L p{2.4cm}}
+\toprule
+\textbf{Lugar} & \textbf{Por qué} & \textbf{Cuándo} \\
+\midrule
+Ciudad Universitaria (UNA Puno, Av. Floral) & Concentra a nuestro público principal & Todo el semestre \\
+Bodegas cerca de la universidad & Venta en consignación, sin local propio & Desde la semana 3 \\
+Feria navideña de la avenida Floral & Feria artesanal navideña Wawaqhatu y venta de nacimientos y adornos cada diciembre (Andina, 2023; La República, 2021) & Diciembre \\
+Jirón Lima (pasaje peatonal) & Es el principal eje comercial del centro, con tiendas, restaurantes, cafés y agencias (Chullos Travel, s.~f.) & Enero y Candelaria \\
+Mercado Bellavista y Mercado Central & Compra de pasankalla natural e insumos; contacto con turistas & Todo el año \\
+WhatsApp e Instagram & Pedidos para grupos y regalos & Todo el año \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{Matriz FODA}
+
+\begin{table}[H]
+\centering
+\caption{Matriz FODA de Hankanti}
+\small
+\begin{tabularx}{\textwidth}{>{\columncolor{verdeF}}L >{\columncolor{rojoD}}L}
+\toprule
+\textbf{Fortalezas} & \textbf{Debilidades} \\
+\midrule
+F1. Producto puneño con historia, en sabores y presentación que no existen en el mercado. &
+D1. Sin RUC ni registro sanitario: solo venta directa. \\
+F2. Inversión baja (S/~354) y producción en casa en lotes pequeños. &
+D2. Poco tiempo por las clases y los exámenes. \\
+F3. Estamos todos los días en la universidad, donde está el público. &
+D3. Vida útil corta y empaque artesanal. \\
+F4. Marca y envase ya diseñados, con doble cierre. &
+D4. Dependemos de proveedores de pasankalla natural. \\
+\bottomrule
+\end{tabularx}
+
+\vspace{6pt}
+\begin{tabularx}{\textwidth}{>{\columncolor{azulO}}L >{\columncolor{amarA}}L}
+\toprule
+\textbf{Oportunidades} & \textbf{Amenazas} \\
+\midrule
+O1. Los estudiantes buscan snacks baratos entre clases. &
+A1. Snacks industriales baratos y conocidos. \\
+O2. Navidad y Candelaria aumentan la compra de dulces y recuerdos. &
+A2. Vacaciones de fin de año que vacían el campus. \\
+O3. WhatsApp, Instagram y TikTok permiten vender sin local. &
+A3. Alza de precios del chocolate, el maíz y el azúcar. \\
+O4. Interés por lo puneño y por productos con identidad. &
+A4. Restricciones para vender en el campus y exigencias sanitarias al crecer. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{Estrategias FO, DO, FA y DA}
+
+\begin{table}[H]
+\centering
+\caption{Estrategias cruzadas}
+\small
+\begin{tabularx}{\textwidth}{p{1.2cm} L p{2.3cm}}
+\toprule
+\textbf{Tipo} & \textbf{Estrategia} & \textbf{Cruce} \\
+\midrule
+\textbf{FO} & Lanzar con degustaciones gratis en la universidad y un video corto que cuente de dónde viene la pasankalla. & F1, F3, O1, O3 \\
+\textbf{DO} & Vender con pedidos anticipados por WhatsApp para producir solo lo vendido y no perder producto. & D2, D3, O3 \\
+\textbf{FA} & Diferenciarnos de los snacks industriales por origen, sabor y envase, con un precio parecido (S/~2.00). & F1, F4, A1 \\
+\textbf{DA} & Antes de las vacaciones, pasar a bodegas, la feria navideña y el jirón Lima, y trabajar con dos proveedores de pasankalla. & D4, A2, A3 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{Estrategias comerciales}
+
+\begin{table}[H]
+\centering
+\caption{Estrategias comerciales}
+\small
+\begin{tabularx}{\textwidth}{p{3.3cm} L p{3cm}}
+\toprule
+\textbf{Estrategia} & \textbf{Cómo se aplica} & \textbf{Meta} \\
+\midrule
+Venta directa en la universidad & Punto fijo autorizado, de 10 a. m. a 1 p. m., con exhibidor y precios visibles & 40 bolsitas por día de venta \\
+Pedidos por WhatsApp Business & Catálogo con fotos; entrega en la puerta de la universidad o en puntos de la ciudad & 40 pedidos en 8 semanas \\
+Consignación en bodegas & 3 bodegas cercanas; precio a la bodega S/~1.60 y venta al público S/~2.00 & 3 bodegas activas \\
+Packs y combos & Pack de 3 sabores a S/~5.50 y pack navideño a S/~7.00 & 25\,\% de las ventas en packs \\
+Ferias y temporadas & Feria navideña de la avenida Floral y venta a turistas antes de la Candelaria & 2 ferias \\
+Precio por volumen & 10 bolsitas a S/~18 para cumpleaños y reuniones & 10 pedidos grandes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{Estrategias de marketing}
+
+\subsection*{Estrategia 1: «Prueba Hankanti» (degustación)}
+\begin{itemize}
+  \item \textbf{Objetivo:} que el público pruebe el producto y compre en el momento.
+  \item \textbf{Acciones:} 60 muestras gratis de 15 g en la primera semana, con el reto ``adivina el sabor''.
+  \item \textbf{Meta:} que 1 de cada 3 personas que prueban compre una bolsita.
+\end{itemize}
+
+\subsection*{Estrategia 2: contenido en redes sociales}
+\begin{itemize}
+  \item \textbf{Objetivo:} dar a conocer la marca en la universidad y en Puno.
+  \item \textbf{Acciones:} 3 videos por semana en TikTok e Instagram (cómo se prepara, reto de sabores a ciegas, historia de la pasankalla) y un anuncio de S/~5 al día durante 8 días, dirigido a Puno y a personas de 17 a 25 años.
+  \item \textbf{Meta:} 300 seguidores y 40 pedidos por WhatsApp al 31 de enero de 2027.
+\end{itemize}
+
+\subsection*{Estrategia 3: fidelización y recomendación}
+\begin{itemize}
+  \item \textbf{Objetivo:} que los clientes vuelvan y traigan amigos.
+  \item \textbf{Acciones:} tarjeta de sellos (a la quinta compra, la sexta bolsita es gratis) y un cupón de S/~0.50 para quien traiga a un amigo.
+  \item \textbf{Meta:} que el 30\,\% de los clientes registrados compre al menos dos veces.
+\end{itemize}
+
+% =====================================================================
+\section{Marketing mix (4P)}
+
+\subsection{Producto}
+\begin{itemize}
+  \item Pasankalla en tres sabores: chocolate, canela con chancaca y maní.
+  \item Bolsita transparente de 40 g con sellado térmico, zip y sello de garantía.
+  \item Sticker frontal con el logo al centro, octógonos de advertencia y etiqueta posterior con la información del producto.
+  \item Producción fresca dos veces por semana; no se vende producto con más de siete días.
+\end{itemize}
+
+\subsection{Precio}
+\begin{itemize}
+  \item \textbf{Método:} costo más margen, comparado con la competencia.
+  \item \textbf{Precios:} S/~2.00 la bolsita; S/~5.50 el pack de 3; S/~7.00 el pack navideño; S/~1.60 a bodegas.
+  \item \textbf{Costo variable promedio:} S/~0.95 por bolsita (sección 10.1).
+  \item \textbf{Precio promedio esperado:} S/~1.90, contando packs, bodegas y cupones. Margen: S/~0.95 por bolsita.
+\end{itemize}
+
+\subsection{Plaza}
+\begin{itemize}
+  \item Venta directa en la Ciudad Universitaria.
+  \item WhatsApp Business con entrega en puntos fijos.
+  \item Tres bodegas en consignación.
+  \item Feria navideña de la avenida Floral y, en enero, tiendas del jirón Lima para turistas.
+\end{itemize}
+
+\subsection{Promoción}
+\begin{itemize}
+  \item Degustación de lanzamiento y reto ``adivina el sabor''.
+  \item Videos cortos en TikTok e Instagram y un anuncio pagado pequeño.
+  \item Afiches con código QR al WhatsApp y exhibidor en el punto de venta.
+  \item Tarjeta de sellos, cupón por recomendación y sorteo de dos packs navideños.
+\end{itemize}
+
+% =====================================================================
+\clearpage
+\section{Presupuesto}
+
+\subsection{Costo por bolsita}
+
+\begin{table}[H]
+\centering
+\caption{Costo variable por bolsita de 40 g (S/)}
+\small
+\begin{tabularx}{\textwidth}{L r r r}
+\toprule
+\textbf{Concepto} & \textbf{Chocolate} & \textbf{Canela y chancaca} & \textbf{Maní} \\
+\midrule
+Pasankalla natural (30 g a S/~12 por kg) & 0.36 & 0.36 & 0.36 \\
+Saborizante & 0.25 & 0.07 & 0.14 \\
+Bolsa transparente con zip & 0.10 & 0.10 & 0.10 \\
+Sticker frontal con logo & 0.15 & 0.15 & 0.15 \\
+Etiqueta posterior & 0.08 & 0.08 & 0.08 \\
+Sello de garantía & 0.03 & 0.03 & 0.03 \\
+Gas, electricidad y merma & 0.04 & 0.08 & 0.06 \\
+\midrule
+\textbf{Costo por bolsita} & \textbf{1.01} & \textbf{0.87} & \textbf{0.92} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+{\footnotesize La cobertura bitter se calculó con una caja de 600 g a S/~14.99 (Plaza Vea, 2026).\par}
+
+Con la mezcla esperada (40\,\% chocolate, 30\,\% canela y 30\,\% maní) el costo promedio es S/~0.94; usamos \textbf{S/~0.95}.
+
+\subsection{Inversión inicial}
+
+\begin{table}[H]
+\centering
+\caption{Presupuesto de arranque}
+\small
+\begin{tabularx}{\textwidth}{p{4.8cm} L r}
+\toprule
+\textbf{Rubro} & \textbf{Detalle} & \textbf{Monto (S/)} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Implementos}} \\
+Selladora manual por impulso, 20 cm & Para el sellado térmico (Falabella Perú, 2026) & 60 \\
+Balanza digital de cocina & Para pesar 40 g exactos & 35 \\
+Mandiles, gorros y guantes & Higiene en la elaboración & 20 \\
+\midrule
+\multicolumn{3}{l}{\textbf{Promoción}} \\
+Muestras para degustación & 60 bolsitas de 15 g & 25 \\
+Anuncio en Instagram y Facebook & S/~5 diarios por 8 días & 40 \\
+Afiches y tarjetas con QR & 2 afiches A3 y 50 tarjetas & 25 \\
+Tarjetas de sellos & 100 tarjetas & 10 \\
+Sorteo & 2 packs navideños & 10 \\
+Exhibidor & Caja de cartón decorada & 10 \\
+\midrule
+Imprevistos & 10\,\% del gasto & 24 \\
+\midrule
+\textbf{Total de gastos} & & \textbf{259} \\
+Capital de trabajo & Insumos y envases de las primeras 100 bolsitas & 95 \\
+\midrule
+\textbf{Inversión inicial} & Aporte de S/~177 por integrante & \textbf{354} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Proyección de ventas}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.95\textwidth, height=6cm,
+  ybar, bar width=18pt, ymin=0, ymax=145,
+  symbolic x coords={S1,S2,S3,S4,S5,S6,S7,S8},
+  xtick={S1,S2,S3,S4,S5,S6,S7,S8},
+  ylabel={Bolsitas vendidas},
+  nodes near coords, nodes near coords style={font=\small},
+  axis lines*=left, ymajorgrids, grid style={gray!20}, enlarge x limits=0.08
+]
+\addplot[fill=borgona, draw=none] coordinates {(S1,60) (S2,90) (S3,120) (S4,70) (S5,80) (S6,90) (S7,110) (S8,120)};
+\end{axis}
+\end{tikzpicture}
+\caption{Meta de ventas por semana, del 7 de diciembre de 2026 al 31 de enero de 2027 (740 bolsitas). S3 incluye la Navidad; S4, Año Nuevo; S7 y S8, la llegada de turistas antes de la Candelaria.}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Resultado esperado del piloto (8 semanas)}
+\begin{tabular}{lr}
+\toprule
+\textbf{Concepto} & \textbf{Monto (S/)} \\
+\midrule
+Ingresos (740 bolsitas $\times$ S/~1.90) & 1\,406 \\
+Costo variable (740 $\times$ S/~0.95) & $-$703 \\
+\textbf{Margen de contribución} & \textbf{703} \\
+Gastos de implementos y promoción & $-$259 \\
+\midrule
+\textbf{Utilidad del piloto} & \textbf{444} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Punto de equilibrio:} S/~259 $\div$ S/~0.95 = \textbf{273 bolsitas}. Con la meta semanal se alcanza en la cuarta semana (340 bolsitas acumuladas).
+
+\textbf{Financiamiento:} aporte propio de los dos integrantes (S/~177 cada uno). No se necesita préstamo.
+
+\subsection{Escenarios}
+
+Se comparan tres resultados posibles del piloto con el mismo precio promedio (S/~1.90), el mismo costo variable (S/~0.95) y los mismos gastos (S/~259):
+
+\begin{itemize}
+  \item \textbf{Pesimista:} se vende la mitad de la meta, por ejemplo si las vacaciones bajan más de lo previsto la venta en la universidad.
+  \item \textbf{Esperado:} se cumple la meta de 740 bolsitas.
+  \item \textbf{Optimista:} la feria navideña y los turistas de enero elevan las ventas a 1\,000 bolsitas (unas 125 por semana, que se cubren con los dos lotes semanales).
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Resultado del piloto en tres escenarios (S/)}
+\small
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Concepto} & \textbf{Pesimista} & \textbf{Esperado} & \textbf{Optimista} \\
+\midrule
+Bolsitas vendidas & 370 & 740 & 1\,000 \\
+Ingresos & 703.00 & 1\,406.00 & 1\,900.00 \\
+Costo variable & $-$351.50 & $-$703.00 & $-$950.00 \\
+Gastos de implementos y promoción & $-$259.00 & $-$259.00 & $-$259.00 \\
+\midrule
+\textbf{Utilidad del piloto} & \textbf{92.50} & \textbf{444.00} & \textbf{691.00} \\
+Utilidad por integrante & 46.25 & 222.00 & 345.50 \\
+Rentabilidad sobre la inversión (S/~354) & 26\,\% & 125\,\% & 195\,\% \\
+Semana en que se cubren los gastos & 7 & 4 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+En los tres escenarios el piloto no pierde dinero. Solo habría pérdida si se venden menos de 273 bolsitas en las ocho semanas, es decir, unas 34 por semana.
+
+% =====================================================================
+\section{Cronograma del piloto}
+
+El piloto dura ocho semanas, de lunes a domingo, desde el 7 de diciembre de 2026 hasta el 31 de enero de 2027.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1.15cm,y=0.52cm, font=\footnotesize]
+\def\lw{5.9}
+% encabezado
+\foreach \i/\d in {1/{7--13 dic},2/{14--20 dic},3/{21--27 dic},4/{28 dic--3 ene},5/{4--10 ene},6/{11--17 ene},7/{18--24 ene},8/{25--31 ene}}{
+  \node[font=\footnotesize\bfseries, text=borgona] at (\lw/1.15+\i-0.5, 1.35) {S\i};
+  \node[font=\tiny, text=marron, align=center, text width=1.05cm] at (\lw/1.15+\i-0.5, 0.55) {\d};
+}
+\foreach [count=\r] \t/\a/\b/\c in {
+  Compra de implementos e insumos/1/1/dorado,
+  Producción (dos lotes por semana)/1/8/borgona,
+  Degustación «Prueba Hankanti»/1/1/dorado,
+  Anuncio pagado (8 días)/1/2/dorado,
+  Contenido en TikTok e Instagram/1/8/borgona,
+  Pedidos por WhatsApp Business/1/8/borgona,
+  Tarjeta de sellos y cupón/1/8/borgona,
+  Encuesta a 30 estudiantes/2/2/dorado,
+  Feria navideña y pack navideño/2/3/dorado,
+  Sorteo de dos packs navideños/3/3/dorado,
+  Consignación en tres bodegas/3/8/borgona,
+  Venta a turistas en el jirón Lima/7/8/dorado,
+  Evaluación de resultados/8/8/marron}{
+  \pgfmathsetmacro{\yy}{-\r+0.2}
+  \node[anchor=west, text width=\lw cm] at (0,\yy) {\t};
+  \fill[\c] (\lw/1.15+\a-1+0.06,\yy-0.32) rectangle (\lw/1.15+\b-0.06,\yy+0.32);
+}
+% venta directa: dos tramos
+\pgfmathsetmacro{\yy}{-14+0.2}
+\node[anchor=west, text width=\lw cm] at (0,\yy) {Venta directa en la universidad};
+\fill[borgona] (\lw/1.15+0.06,\yy-0.32) rectangle (\lw/1.15+3-0.06,\yy+0.32);
+\fill[borgona] (\lw/1.15+4+0.06,\yy-0.32) rectangle (\lw/1.15+8-0.06,\yy+0.32);
+% rejilla
+\foreach \i in {0,...,8} \draw[gray!30] (\lw/1.15+\i,0.1) -- (\lw/1.15+\i,-14.3);
+\draw[gray!50] (0,0.1) -- (\lw/1.15+8,0.1);
+\draw[gray!50] (0,-14.3) -- (\lw/1.15+8,-14.3);
+\end{tikzpicture}
+\caption{Cronograma del piloto. En la semana 4 (Año Nuevo) no hay venta en la universidad; se vende por WhatsApp y en bodegas.}
+\end{figure}
+
+% =====================================================================
+\section{Indicadores de control}
+
+Cada domingo los dos integrantes revisan estos indicadores con el registro de ventas y las estadísticas de las redes.
+
+\begin{table}[H]
+\centering
+\caption{Indicadores de control del piloto}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.3cm} L >{\raggedright\arraybackslash}p{1.9cm} >{\raggedright\arraybackslash}p{3.4cm}}
+\toprule
+\textbf{Indicador} & \textbf{Cómo se mide} & \textbf{Frecuencia} & \textbf{Meta} \\
+\midrule
+Bolsitas vendidas & Registro diario de ventas & Semanal & 740 en 8 semanas (figura 3) \\
+Punto de equilibrio & Ventas acumuladas & Semanal & 273 bolsitas en la semana 4 \\
+Ventas por sabor & Registro diario de ventas & Semanal & 40\,\% chocolate, 30\,\% canela, 30\,\% maní \\
+Conversión de la degustación & Compras entre personas que prueban & Semana 1 & 1 de cada 3 \\
+Seguidores & TikTok e Instagram & Semanal & 300 al 31 de enero \\
+Pedidos por WhatsApp & Registro de pedidos & Semanal & 40 en 8 semanas \\
+Ventas en packs & Registro diario de ventas & Semanal & 25\,\% de las ventas \\
+Bodegas activas & Visita a cada bodega & Semanal & 3 bodegas \\
+Recompra & Tarjetas de sellos & Final & 30\,\% de clientes registrados \\
+Utilidad & Ingresos menos costos y gastos & Final & S/~444 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Regla de ajuste.} Si en dos semanas seguidas las ventas quedan 20\,\% o más por debajo de la meta, se reduce el lote de producción para no perder producto, se repite la degustación y se refuerza la venta por WhatsApp y en bodegas. Si un sabor vende menos del 20\,\% del total, se produce menos de ese sabor.
+
+% =====================================================================
+\section{Modelo de negocio (lienzo Canvas)}
+
+\begin{figure}[H]
+\centering
+\newcommand{\nohy}{\hyphenpenalty=10000\exhyphenpenalty=10000\relax}
+\newcommand{\cbox}[6]{%
+  \draw[borgona, line width=0.8pt, fill=#6] (#1,#2) rectangle ++(#3,-#4);
+  \node[anchor=north west, text width=#3 cm-0.3cm, align=left, font=\footnotesize\nohy, inner sep=0pt] at (#1+0.15,#2-0.15) {#5};}
+\begin{tikzpicture}
+\cbox{0}{0}{3.1}{12}{\textbf{\color{borgona}Socios clave}\\[3pt]Vendedores de pasankalla del Mercado Bellavista y del Mercado Central.\\[3pt]Imprenta de stickers en Puno.\\[3pt]Tres bodegas cercanas a la universidad.\\[3pt]Tiendas del jirón Lima.}{white}
+\cbox{3.1}{0}{3.1}{6}{\textbf{\color{borgona}Actividades clave}\\[3pt]Producción dos veces por semana.\\[3pt]Sellado y etiquetado.\\[3pt]Venta y entrega de pedidos.\\[3pt]Contenido en redes.}{white}
+\cbox{3.1}{-6}{3.1}{6}{\textbf{\color{borgona}Recursos clave}\\[3pt]Selladora, balanza y cocina.\\[3pt]Marca y logo Hankanti.\\[3pt]Los dos integrantes.\\[3pt]Redes sociales y WhatsApp Business.}{white}
+\cbox{6.2}{0}{3.1}{12}{\textbf{\color{borgona}Propuesta de valor}\\[3pt]Pasankalla puneña en tres sabores nuevos: chocolate, canela con chancaca y maní.\\[3pt]Bolsita de 40 g con doble cierre y sello de garantía.\\[3pt]Producto fresco, de la zona y con marca propia.\\[3pt]A S/~2.00, el precio de un snack de kiosco.}{marfil}
+\cbox{9.3}{0}{3.1}{6}{\textbf{\color{borgona}Relación con clientes}\\[3pt]Trato directo en el punto de venta.\\[3pt]Reto «adivina el sabor».\\[3pt]Tarjeta de sellos y cupón por recomendación.}{white}
+\cbox{9.3}{-6}{3.1}{6}{\textbf{\color{borgona}Canales}\\[3pt]Venta en la Ciudad Universitaria.\\[3pt]WhatsApp Business.\\[3pt]Bodegas en consignación.\\[3pt]Feria navideña y jirón Lima.}{white}
+\cbox{12.4}{0}{3.1}{12}{\textbf{\color{borgona}Segmentos de clientes}\\[3pt]Universitarios de 17 a 25 años de la UNA Puno (principal).\\[3pt]Familias de Puno, en Navidad.\\[3pt]Turistas, antes de la Candelaria.}{white}
+\cbox{0}{-12}{7.75}{2.9}{\textbf{\color{borgona}Estructura de costos}\\[3pt]Costo variable: S/~0.95 por bolsita.\\[2pt]Implementos y promoción: S/~259.\\[2pt]Capital de trabajo: S/~95. Inversión total: S/~354.}{white}
+\cbox{7.75}{-12}{7.75}{2.9}{\textbf{\color{borgona}Fuentes de ingreso}\\[3pt]Bolsita S/~2.00; pack de 3 S/~5.50; pack navideño S/~7.00.\\[2pt]Venta a bodegas S/~1.60; 10 bolsitas S/~18.\\[2pt]Pago en efectivo, Yape o Plin.}{white}
+\end{tikzpicture}
+\caption{Lienzo del modelo de negocio de Hankanti}
+\end{figure}
+
+% =====================================================================
+\section*{Conclusiones}
+\addcontentsline{toc}{section}{Conclusiones}
+
+\begin{enumerate}
+  \item La pasankalla saborizada es un emprendimiento real y viable para dos estudiantes: requiere S/~354, se produce en casa y usa un envase sencillo pero seguro.
+  \item Su diferencia está en ofrecer un producto puneño con sabores nuevos, marca y doble cierre, al precio de un snack de kiosco.
+  \item Con un margen de S/~0.95 por bolsita, basta vender 273 unidades para cubrir los gastos; la meta de 740 deja una utilidad de S/~444, y aun vendiendo la mitad el piloto gana S/~92.50.
+  \item Las vacaciones de fin de año son el mayor riesgo; se enfrentan con WhatsApp, bodegas, la feria navideña y la venta a turistas antes de la Candelaria.
+  \item El cronograma y los indicadores semanales permiten corregir a tiempo; al cerrar el piloto, el siguiente paso es el RUC y el registro sanitario de DIGESA.
+\end{enumerate}
+
+% =====================================================================
+\section*{Referencias}
+\addcontentsline{toc}{section}{Referencias}
+\begingroup
+\small
+\setlength{\parindent}{-1.27cm}
+\setlength{\leftskip}{1.27cm}
+\setlength{\parskip}{5pt}
+\raggedright
+
+Andina. (2023, 15 de diciembre). \emph{Puno: Feria Artesanal Navideña Wawaqhatu 2023 abre sus puertas}. \url{https://andina.pe/agencia/noticia-puno-feria-artesanal-navidena-wawaqhatu-2023-abre-sus-puertas-966961.aspx}
+
+Chullos Travel Peru. (s.~f.). \emph{Lima Street (pedestrian zone): shopping, local gastronomy, urban life}. \url{https://www.chullostravelperu.com/blog/?p=34533}
+
+El Búho. (2026). \emph{Festividad Virgen de la Candelaria 2027 se lanzará el 22 de noviembre en el Estadio Nacional}. \url{https://elbuho.pe/?p=443076}
+
+Falabella Perú. (2026). \emph{Selladora de bolsas manual} [Catálogo en línea]. \url{https://www.falabella.com.pe/falabella-pe/shop/selladora-de-bolsas-manual}
+
+Indecopi. (2021, 18 de setiembre). \emph{Entran en vigencia nuevos parámetros técnicos para la colocación de advertencias publicitarias ``octógonos'' en etiquetas de los alimentos} [Nota de prensa]. \url{https://www.gob.pe/institucion/indecopi/noticias/523449}
+
+La República. (2021, 24 de diciembre). \emph{Puno: pobladores instalan árboles navideños hechos de totora en puerto e islas flotantes de los Uros}. \url{https://larepublica.pe/sociedad/2021/12/24/puno-pobladores-instalan-arboles-navidenos-hechos-de-totora-en-puerto-e-islas-flotantes-de-los-uros-lrsd}
+
+Perú Gestiona. (2026a). \emph{Nuevo RUS 2026: Régimen Único Simplificado para pequeños negocios}. \url{https://perugestiona.pe/tramites-sunat/nuevo-rus/}
+
+Perú Gestiona. (2026b). \emph{Registro sanitario DIGESA 2026: requisitos para productos alimenticios}. \url{https://perugestiona.pe/emprendimiento/registro-sanitario-digesa/}
+
+Plaza Vea. (2026). \emph{Repostería: chocolate bitter} [Catálogo en línea]. \url{https://www.plazavea.com.pe/lbc/reposteria-chocolate-bitter}
+
+QS Top Universities. (s.~f.). \emph{Universidad Nacional del Altiplano}. \url{https://www.topuniversities.com/node/293499}
+
+Recetario de Cocina. (2026). \emph{El popcorn de los Andes: cómo se hace la pasankalla}. \url{https://www.recetario-de-cocina.com/articulos/que-es-la-pasankalla-el-popcorn-de-los-andes-de-bolivia-y-peru}
+
+RPP. (2026). \emph{La Festividad de la Virgen de la Candelaria movió más de S/~117 millones y atrajo a casi 93\,000 turistas en 2026}. \url{https://rpp.pe/peru/actualidad/la-festividad-de-la-virgen-de-la-candelaria-movio-mas-de-s-117-millones-y-atrajo-a-casi-93-000-turistas-en-2026-noticia-1676972}
+
+Wikipedia. (2026). \emph{Pasankalla}. \url{https://es.wikipedia.org/wiki/Pasankalla}
+
+\endgroup
+\end{document}
