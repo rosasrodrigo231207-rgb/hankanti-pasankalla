@@ -25,8 +25,8 @@ window.HANKANTI_CATALOGO = [
   },
   {
     id: "pack3", nombre: "Pack de 3 sabores", precio: 5.50, unidades: 3,
-    descripcion: "Una bolsita de cada sabor: chocolate, canela y chancaca, y maní.",
-    imagen: "img/packs.jpg", octogonos: ["azucar", "grasas"], alergenos: "Contiene leche y maní.",
+    descripcion: "Tres bolsitas de 40 g. Ármalo con los sabores que quieras.",
+    imagen: "img/packs.jpg", octogonos: ["azucar", "grasas"], alergenos: "Puede contener leche y maní.",
     stock: 20, activo: true, orden: 4
   },
   {
@@ -37,8 +37,23 @@ window.HANKANTI_CATALOGO = [
   },
   {
     id: "fiesta", nombre: "Pack fiesta (10 bolsitas)", precio: 18.00, unidades: 10,
-    descripcion: "Diez bolsitas surtidas para cumpleaños y reuniones.",
-    imagen: "img/packs.jpg", octogonos: ["azucar", "grasas"], alergenos: "Contiene leche y maní.",
+    descripcion: "Diez bolsitas de 40 g para cumpleaños y reuniones. Ármalo a tu gusto.",
+    imagen: "img/packs.jpg", octogonos: ["azucar", "grasas"], alergenos: "Puede contener leche y maní.",
     stock: 10, activo: true, orden: 6
   }
+];
+
+/* Packs que el cliente puede armar: id del producto → cantidad de bolsitas */
+window.HANKANTI_PACKS_ARMABLES = { pack3: 3, fiesta: 10 };
+window.HANKANTI_SABORES = [
+  { id: "chocolate", nombre: "Chocolate", color: "#4a2a20" },
+  { id: "canela", nombre: "Canela y chancaca", color: "#c58a38" },
+  { id: "mani", nombre: "Maní", color: "#e8cf9a" }
+];
+
+/* Cupones iniciales del modo local (en Supabase están en esquema.sql) */
+window.HANKANTI_CUPONES = [
+  { codigo: "BIENVENIDA", descripcion: "S/ 1.00 de descuento en tu primera compra", tipo: "monto", valor: 1.00, minimo: 2.00, vence: null, max_usos: null, una_vez_por_celular: true, destacado: false, activo: true },
+  { codigo: "ADIVINA", descripcion: "Premio del juego «Adivina el sabor»: S/ 0.50 de descuento", tipo: "monto", valor: 0.50, minimo: 2.00, vence: null, max_usos: null, una_vez_por_celular: true, destacado: false, activo: true },
+  { codigo: "PUNO10", descripcion: "10 % de descuento en compras desde S/ 10", tipo: "porcentaje", valor: 10, minimo: 10.00, vence: "2027-01-31", max_usos: 100, una_vez_por_celular: true, destacado: true, activo: true }
 ];
