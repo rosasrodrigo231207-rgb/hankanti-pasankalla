@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hankanti · Pasankalla saborizada de Puno</title>
+  <meta name="description" content="Hankanti: pasankalla saborizada hecha en Puno. Chocolate, canela con chancaca y maní en bolsitas de 40 g. Pide en línea y recoge en la universidad.">
+  <meta property="og:title" content="Hankanti · Pasankalla saborizada de Puno">
+  <meta property="og:description" content="Sabor andino, en cada bocado. Pide en línea y recoge en Puno.">
+  <meta property="og:image" content="img/packs.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#productos">Ir a los productos</a>
+
+  <header class="cabecera">
+    <div class="contenedor cab-fila">
+      <a class="marca" href="index.html" aria-label="Hankanti, inicio">
+        <img src="img/logo.png" alt="" width="44" height="40">
+        <span>Hankanti</span>
+      </a>
+      <button id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+      <nav id="nav" class="nav">
+        <a href="#productos">Productos</a>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#donde">Dónde encontrarnos</a>
+        <a href="admin.html" id="enlace-admin" hidden>Panel</a>
+        <a href="cuenta.html" id="enlace-cuenta">Ingresar</a>
+      </nav>
+      <button id="abrir-carrito" class="btn-carrito" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.6 3H21l-2 8H7.4L4.3 2H1v2h2.2Z"/></svg>
+        <span id="cuenta-carrito" class="badge" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-fila">
+        <div class="hero-texto">
+          <p class="etiqueta">Hecho en Puno</p>
+          <h1>Pasankalla saborizada, con el sabor del altiplano</h1>
+          <p class="lead">Maíz gigante reventado de la zona del lago Titicaca, en tres sabores nuevos y en bolsita de 40 g con doble cierre. A S/&nbsp;2.00, el precio de un snack de kiosco.</p>
+          <div class="acciones">
+            <a class="btn primario" href="#productos">Ver productos</a>
+            <a class="btn secundario" href="cuenta.html">Crear mi cuenta</a>
+          </div>
+          <p class="eslogan">«Sabor andino, en cada bocado»</p>
+        </div>
+        <div class="hero-img">
+          <img src="img/packs.jpg" alt="Tres bolsitas Hankanti: chocolate, canela y chancaca, y maní" width="1200" height="900">
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="seccion">
+      <div class="contenedor">
+        <h2>Nuestros productos</h2>
+        <p class="sub">Producción fresca dos veces por semana. No vendemos producto con más de siete días.</p>
+        <div id="lista-productos" class="grid-productos" aria-live="polite">
+          <p class="cargando">Cargando productos…</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sellos" class="seccion banda">
+      <div class="contenedor sellos-fila">
+        <div>
+          <h2>Tarjeta de sellos digital</h2>
+          <p>Crea tu cuenta y cada pedido entregado suma un sello. Con 5 sellos, tu siguiente pedido trae una bolsita gratis (S/ 2.00 de descuento).</p>
+          <a class="btn primario" href="cuenta.html">Ver mi tarjeta</a>
+        </div>
+        <div class="tarjeta-demo" aria-hidden="true">
+          <span class="sello lleno">1</span><span class="sello lleno">2</span><span class="sello lleno">3</span><span class="sello">4</span><span class="sello">5</span><span class="sello premio">🎁</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-comprar" class="seccion">
+      <div class="contenedor">
+        <h2>Cómo comprar</h2>
+        <ol class="pasos">
+          <li><strong>Elige</strong><span>Agrega tus sabores o packs al carrito.</span></li>
+          <li><strong>Confirma</strong><span>Escribe tu nombre, tu celular y el punto de entrega. No necesitas cuenta.</span></li>
+          <li><strong>Envía por WhatsApp</strong><span>Tu pedido llega armado a nuestro WhatsApp y te confirmamos la hora.</span></li>
+          <li><strong>Recoge y paga</strong><span id="texto-pagos">Pago contra entrega: efectivo, Yape o Plin.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="donde" class="seccion banda">
+      <div class="contenedor">
+        <h2>Dónde encontrarnos</h2>
+        <p class="sub" id="texto-horario"></p>
+        <ul id="lista-puntos" class="puntos"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-fila">
+      <div>
+        <strong>Hankanti</strong> · Pasankalla saborizada · Puno, Perú<br>
+        Emprendimiento de estudiantes de la Universidad Nacional del Altiplano.
+      </div>
+      <div class="pie-legal">
+        Advertencias según la Ley 30021 de alimentación saludable.<br>
+        <span id="modo"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Carrito -->
+  <div id="velo" class="velo" hidden></div>
+  <aside id="carrito" class="carrito" aria-label="Carrito" aria-hidden="true">
+    <div class="carrito-cab">
+      <h2>Tu carrito</h2>
+      <button id="cerrar-carrito" class="cerrar" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div id="carrito-items" class="carrito-items"></div>
+    <form id="form-pedido" class="carrito-form" novalidate>
+      <div class="totales">
+        <div><span>Subtotal</span><strong id="c-subtotal">S/ 0.00</strong></div>
+        <div id="fila-descuento" hidden><span>Premio de sellos</span><strong id="c-descuento">−S/ 0.00</strong></div>
+        <div class="total"><span>Total</span><strong id="c-total">S/ 0.00</strong></div>
+      </div>
+      <label id="caja-canje" class="check" hidden>
+        <input type="checkbox" id="f-canje"> Usar mi premio: 1 bolsita gratis (−S/ 2.00)
+      </label>
+      <label>Nombre <input id="f-nombre" autocomplete="name" maxlength="80" required></label>
+      <label>Celular <input id="f-telefono" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="9XXXXXXXX" required></label>
+      <label>Punto de entrega <select id="f-entrega" required></select></label>
+      <label>Nota (opcional) <textarea id="f-nota" rows="2" maxlength="300" placeholder="Ej.: entregar a las 11 a. m."></textarea></label>
+      <p id="error-pedido" class="error" role="alert"></p>
+      <button type="submit" id="btn-pedir" class="btn primario ancho">Confirmar pedido</button>
+      <p class="mini" id="texto-pagos-2"></p>
+    </form>
+  </aside>
+
+  <!-- Confirmación -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-caja">
+      <h2 id="modal-titulo">¡Pedido registrado!</h2>
+      <div id="modal-cuerpo"></div>
+      <a id="btn-whatsapp" class="btn whatsapp ancho" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+      <button id="cerrar-modal" class="btn secundario ancho">Seguir comprando</button>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/tienda.js"></script>
+</body>
+</html>
