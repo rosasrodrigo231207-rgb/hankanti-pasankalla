@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi cuenta · Hankanti</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cab-fila">
+      <a class="marca" href="index.html" aria-label="Hankanti, inicio">
+        <img src="img/logo.png" alt="" width="44" height="40">
+        <span>Hankanti</span>
+      </a>
+      <button id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+      <nav id="nav" class="nav">
+        <a href="index.html#productos">Productos</a>
+        <a href="index.html#como-comprar">Cómo comprar</a>
+        <a href="admin.html" id="enlace-admin" hidden>Panel</a>
+        <a href="cuenta.html" id="enlace-cuenta" aria-current="page">Ingresar</a>
+      </nav>
+      <a href="index.html" class="btn-carrito" aria-label="Ir a la tienda">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.6 3H21l-2 8H7.4L4.3 2H1v2h2.2Z"/></svg>
+        <span id="cuenta-carrito" class="badge" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <p class="cargando" id="cargando">Cargando…</p>
+
+      <!-- Sin sesión -->
+      <section id="vista-acceso" class="acceso" hidden>
+        <div class="pestanas" role="tablist">
+          <button role="tab" id="tab-ingresar" aria-selected="true" aria-controls="form-ingresar">Ingresar</button>
+          <button role="tab" id="tab-registro" aria-selected="false" aria-controls="form-registro">Crear cuenta</button>
+        </div>
+        <form id="form-ingresar" class="tarjeta form" novalidate>
+          <h1>Ingresa a tu cuenta</h1>
+          <label>Correo <input type="email" id="i-email" autocomplete="email" required></label>
+          <label>Contraseña <input type="password" id="i-pass" autocomplete="current-password" required></label>
+          <p class="error" id="i-error" role="alert"></p>
+          <button class="btn primario ancho" id="btn-ingresar">Ingresar</button>
+        </form>
+        <form id="form-registro" class="tarjeta form" novalidate hidden>
+          <h1>Crea tu cuenta</h1>
+          <p class="mini">Con tu cuenta ves tus pedidos y juntas sellos: con 5, una bolsita gratis.</p>
+          <label>Nombre <input id="r-nombre" autocomplete="name" maxlength="80" required></label>
+          <label>Correo <input type="email" id="r-email" autocomplete="email" required></label>
+          <label>Celular <input id="r-telefono" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="9XXXXXXXX" required></label>
+          <label>Contraseña (mínimo 6 caracteres) <input type="password" id="r-pass" autocomplete="new-password" required></label>
+          <p class="error" id="r-error" role="alert"></p>
+          <button class="btn primario ancho" id="btn-registrar">Crear cuenta</button>
+        </form>
+      </section>
+
+      <!-- Con sesión -->
+      <section id="vista-cuenta" hidden>
+        <div class="cuenta-cab">
+          <div>
+            <h1 id="saludo">Hola</h1>
+            <p class="sub" id="datos-usuario"></p>
+          </div>
+          <button class="btn secundario" id="btn-salir">Cerrar sesión</button>
+        </div>
+
+        <div class="tarjeta sellos-tarjeta">
+          <h2>Tu tarjeta de sellos</h2>
+          <div class="sellos-fila-c" id="sellos"></div>
+          <p id="texto-sellos"></p>
+          <a class="btn primario" href="index.html#productos" id="btn-usar" hidden>Usar mi premio en un pedido</a>
+        </div>
+
+        <h2>Mis pedidos</h2>
+        <div id="mis-pedidos" class="lista-pedidos"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-fila">
+      <div><strong>Hankanti</strong> · Pasankalla saborizada · Puno, Perú</div>
+      <div class="pie-legal"><span id="modo"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/cuenta.js"></script>
+</body>
+</html>
