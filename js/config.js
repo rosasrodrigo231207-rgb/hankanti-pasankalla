@@ -9,7 +9,7 @@
  *    (Supabase > Project Settings > API > Project URL y anon public key)
  */
 window.HANKANTI_CONFIG = {
-  whatsapp: "51900000000",
+  whatsapp: "51935316873",
 
   supabaseUrl: "",
   supabaseAnonKey: "",

@@ -36,7 +36,7 @@ El sistema elige el modo según `js/config.js`:
 En `js/config.js` cambia esta línea por el número que recibirá los pedidos (51 + 9 dígitos, sin espacios):
 
 ```js
-whatsapp: "51900000000",
+whatsapp: "51935316873",
 ```
 
 ### 2. Cuentas reales con Supabase (opcional, gratis)
