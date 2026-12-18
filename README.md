@@ -4,7 +4,7 @@ Sitio web del emprendimiento **Hankanti**: catálogo, carrito, pedidos por Whats
 
 > «Sabor andino, en cada bocado»
 
-**Página publicada:** https://rosasrodrigo231207-rgb.github.io/hankanti/
+**Página publicada:** https://rosasrodrigo231207-rgb.github.io/hankanti-pasankalla/
 
 Proyecto del curso de **Marketing** (docente: Yucra Quispe Roger), Facultad de Ingeniería Estadística e Informática, Universidad Nacional del Altiplano – Puno.
 
@@ -66,12 +66,12 @@ y entra a <http://localhost:8000>.
 
 ## Publicar con GitHub Pages
 **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save.**
-En uno o dos minutos la página queda en `https://rosasrodrigo231207-rgb.github.io/hankanti/`.
+En uno o dos minutos la página queda en `https://rosasrodrigo231207-rgb.github.io/hankanti-pasankalla/`.
 
 ## Estructura
 
 ```
-hankanti/
+hankanti-pasankalla/
 ├── index.html          Tienda: catálogo, carrito y pedido
 ├── cuenta.html         Ingreso, registro, tarjeta de sellos y mis pedidos
 ├── admin.html          Panel de administración
