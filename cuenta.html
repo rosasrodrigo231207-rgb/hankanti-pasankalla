@@ -4,7 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mi cuenta · Hankanti</title>
+  <meta name="theme-color" content="#641d2b">
   <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -17,7 +21,8 @@
       <button id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
       <nav id="nav" class="nav">
         <a href="index.html#productos">Productos</a>
-        <a href="index.html#como-comprar">Cómo comprar</a>
+        <a href="index.html#arma">Arma tu pack</a>
+        <a href="seguimiento.html">Seguir pedido</a>
         <a href="admin.html" id="enlace-admin" hidden>Panel</a>
         <a href="cuenta.html" id="enlace-cuenta" aria-current="page">Ingresar</a>
       </nav>
@@ -27,6 +32,7 @@
       </a>
     </div>
   </header>
+  <div class="aguayo fino" aria-hidden="true"></div>
 
   <main class="seccion">
     <div class="contenedor">
@@ -47,7 +53,7 @@
         </form>
         <form id="form-registro" class="tarjeta form" novalidate hidden>
           <h1>Crea tu cuenta</h1>
-          <p class="mini">Con tu cuenta ves tus pedidos y juntas sellos: con 5, una bolsita gratis.</p>
+          <p class="mini">Con tu cuenta ves tus pedidos, juntas sellos (con 5, una bolsita gratis) y recibes el cupón <strong>BIENVENIDA</strong> de S/&nbsp;1.00.</p>
           <label>Nombre <input id="r-nombre" autocomplete="name" maxlength="80" required></label>
           <label>Correo <input type="email" id="r-email" autocomplete="email" required></label>
           <label>Celular <input id="r-telefono" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="9XXXXXXXX" required></label>
@@ -67,11 +73,17 @@
           <button class="btn secundario" id="btn-salir">Cerrar sesión</button>
         </div>
 
-        <div class="tarjeta sellos-tarjeta">
-          <h2>Tu tarjeta de sellos</h2>
-          <div class="sellos-fila-c" id="sellos"></div>
-          <p id="texto-sellos"></p>
-          <a class="btn primario" href="index.html#productos" id="btn-usar" hidden>Usar mi premio en un pedido</a>
+        <div class="cuenta-grid">
+          <div class="tarjeta sellos-tarjeta">
+            <h2>Tu tarjeta de sellos</h2>
+            <div class="sellos-fila-c" id="sellos"></div>
+            <p id="texto-sellos"></p>
+            <a class="btn dorado" href="index.html#productos" id="btn-usar" hidden>Usar mi premio en un pedido</a>
+          </div>
+          <div class="tarjeta">
+            <h2>Mis vales</h2>
+            <div id="mis-vales" class="vales-lista"></div>
+          </div>
         </div>
 
         <h2>Mis pedidos</h2>
@@ -81,6 +93,7 @@
   </main>
 
   <footer class="pie">
+    <div class="aguayo fino" aria-hidden="true"></div>
     <div class="contenedor pie-fila">
       <div><strong>Hankanti</strong> · Pasankalla saborizada · Puno, Perú</div>
       <div class="pie-legal"><span id="modo"></span></div>
