@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Panel · Hankanti</title>
+  <meta name="theme-color" content="#641d2b">
   <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -24,6 +28,7 @@
       <span></span>
     </div>
   </header>
+  <div class="aguayo fino" aria-hidden="true"></div>
 
   <main class="seccion">
     <div class="contenedor">
@@ -43,14 +48,57 @@
           </div>
         </div>
 
-        <div class="kpis" id="kpis"></div>
+        <div class="pestanas-panel" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="resumen">Resumen</button>
+          <button role="tab" aria-selected="false" data-tab="pedidos">Pedidos <span id="n-pendientes"></span></button>
+          <button role="tab" aria-selected="false" data-tab="productos">Productos</button>
+          <button role="tab" aria-selected="false" data-tab="cupones">Cupones y promociones</button>
+          <button role="tab" aria-selected="false" data-tab="opiniones">Opiniones</button>
+        </div>
 
-        <div class="dos-col">
-          <div class="tarjeta">
-            <h2>Unidades vendidas por producto</h2>
-            <p class="mini">Solo pedidos entregados.</p>
-            <div id="barras" class="barras"></div>
+        <!-- RESUMEN -->
+        <div data-panel="resumen">
+          <div class="kpis" id="kpis"></div>
+          <div class="dos-col">
+            <div class="tarjeta">
+              <h2>Unidades vendidas por producto</h2>
+              <p class="mini">Solo pedidos entregados.</p>
+              <div id="barras" class="barras"></div>
+            </div>
+            <div class="tarjeta">
+              <h2>Cupones más usados</h2>
+              <p class="mini">Pedidos no cancelados.</p>
+              <div id="barras-cupones" class="barras"></div>
+            </div>
           </div>
+        </div>
+
+        <!-- PEDIDOS -->
+        <div data-panel="pedidos" hidden>
+          <div class="tarjeta">
+            <div class="cuenta-cab">
+              <h2>Pedidos</h2>
+              <label class="filtro">Estado
+                <select id="filtro">
+                  <option value="">Todos</option>
+                  <option value="pendiente">Pendiente</option>
+                  <option value="confirmado">Confirmado</option>
+                  <option value="entregado">Entregado</option>
+                  <option value="cancelado">Cancelado</option>
+                </select>
+              </label>
+            </div>
+            <div class="tabla-scroll">
+              <table class="tabla" id="tabla-pedidos">
+                <thead><tr><th>Código</th><th>Fecha</th><th>Cliente</th><th>Detalle</th><th>Entrega</th><th>Total</th><th>Estado</th><th>Acciones</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTOS -->
+        <div data-panel="productos" hidden>
           <div class="tarjeta">
             <h2>Productos y stock</h2>
             <div class="tabla-scroll">
@@ -62,24 +110,55 @@
           </div>
         </div>
 
-        <div class="tarjeta">
-          <div class="cuenta-cab">
-            <h2>Pedidos</h2>
-            <label class="filtro">Estado
-              <select id="filtro">
-                <option value="">Todos</option>
-                <option value="pendiente">Pendiente</option>
-                <option value="confirmado">Confirmado</option>
-                <option value="entregado">Entregado</option>
-                <option value="cancelado">Cancelado</option>
-              </select>
-            </label>
+        <!-- CUPONES -->
+        <div data-panel="cupones" hidden>
+          <div class="tarjeta">
+            <h2 id="titulo-form-cupon">Nuevo cupón</h2>
+            <p class="mini">Los cupones <strong>destacados</strong> aparecen en la franja superior y en «Promociones» de la tienda. Los demás solo funcionan si el cliente conoce el código.</p>
+            <form id="form-cupon" class="form-cupon" novalidate>
+              <label>Código <input id="c-codigo" maxlength="20" placeholder="FERIA5" required></label>
+              <label class="ancho2">Descripción <input id="c-descripcion" maxlength="120" placeholder="S/ 0.50 de descuento en la feria" required></label>
+              <label>Tipo
+                <select id="c-tipo"><option value="monto">Monto (S/)</option><option value="porcentaje">Porcentaje (%)</option></select>
+              </label>
+              <label>Valor <input id="c-valor" type="number" min="0.1" step="0.1" required></label>
+              <label>Compra mínima (S/) <input id="c-minimo" type="number" min="0" step="0.5" value="0"></label>
+              <label>Vence (opcional) <input id="c-vence" type="date"></label>
+              <label>Usos máximos (opcional) <input id="c-max" type="number" min="1" step="1"></label>
+              <div class="checks">
+                <label><input type="checkbox" id="c-unavez" checked> Una vez por celular</label>
+                <label><input type="checkbox" id="c-destacado"> Destacado en la tienda</label>
+                <label><input type="checkbox" id="c-activo" checked> Activo</label>
+              </div>
+              <p class="error" id="c-error" role="alert"></p>
+              <div class="acciones">
+                <button class="btn primario" id="btn-guardar-cupon">Crear cupón</button>
+                <button type="button" class="btn secundario" id="btn-cancelar-cupon" hidden>Cancelar edición</button>
+              </div>
+            </form>
           </div>
-          <div class="tabla-scroll">
-            <table class="tabla" id="tabla-pedidos">
-              <thead><tr><th>Código</th><th>Fecha</th><th>Cliente</th><th>Detalle</th><th>Entrega</th><th>Total</th><th>Estado</th><th>Acciones</th></tr></thead>
-              <tbody></tbody>
-            </table>
+          <div class="tarjeta">
+            <h2>Cupones</h2>
+            <div class="tabla-scroll">
+              <table class="tabla" id="tabla-cupones">
+                <thead><tr><th>Código</th><th>Descripción</th><th>Descuento</th><th>Mínimo</th><th>Vence</th><th>Usos</th><th>Destacado</th><th>Activo</th><th></th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- OPINIONES -->
+        <div data-panel="opiniones" hidden>
+          <div class="tarjeta">
+            <h2>Opiniones de clientes</h2>
+            <p class="mini">Solo pueden opinar clientes con cuenta y pedido entregado. Ocultar una opinión la quita de la tienda.</p>
+            <div class="tabla-scroll">
+              <table class="tabla" id="tabla-opiniones">
+                <thead><tr><th>Fecha</th><th>Pedido</th><th>Cliente</th><th>Estrellas</th><th>Comentario</th><th>Estado</th><th></th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
           </div>
         </div>
       </section>
