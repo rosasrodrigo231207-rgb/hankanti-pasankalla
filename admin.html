@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel · Hankanti</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cab-fila">
+      <a class="marca" href="index.html" aria-label="Hankanti, inicio">
+        <img src="img/logo.png" alt="" width="44" height="40">
+        <span>Hankanti · Panel</span>
+      </a>
+      <button id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+      <nav id="nav" class="nav">
+        <a href="index.html">Tienda</a>
+        <a href="admin.html" id="enlace-admin" aria-current="page" hidden>Panel</a>
+        <a href="cuenta.html" id="enlace-cuenta">Ingresar</a>
+      </nav>
+      <span></span>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <p class="cargando" id="cargando">Cargando…</p>
+
+      <section id="sin-permiso" class="tarjeta" hidden>
+        <h1>Panel de administración</h1>
+        <p>Esta sección es solo para el equipo de Hankanti. <a href="cuenta.html">Ingresa con una cuenta de administrador</a>.</p>
+      </section>
+
+      <section id="panel" hidden>
+        <div class="cuenta-cab">
+          <h1>Panel de administración</h1>
+          <div class="acciones">
+            <button class="btn secundario" id="btn-actualizar">Actualizar</button>
+            <button class="btn secundario" id="btn-csv">Descargar pedidos (CSV)</button>
+          </div>
+        </div>
+
+        <div class="kpis" id="kpis"></div>
+
+        <div class="dos-col">
+          <div class="tarjeta">
+            <h2>Unidades vendidas por producto</h2>
+            <p class="mini">Solo pedidos entregados.</p>
+            <div id="barras" class="barras"></div>
+          </div>
+          <div class="tarjeta">
+            <h2>Productos y stock</h2>
+            <div class="tabla-scroll">
+              <table class="tabla" id="tabla-productos">
+                <thead><tr><th>Producto</th><th>Precio (S/)</th><th>Stock</th><th>Visible</th><th></th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          <div class="cuenta-cab">
+            <h2>Pedidos</h2>
+            <label class="filtro">Estado
+              <select id="filtro">
+                <option value="">Todos</option>
+                <option value="pendiente">Pendiente</option>
+                <option value="confirmado">Confirmado</option>
+                <option value="entregado">Entregado</option>
+                <option value="cancelado">Cancelado</option>
+              </select>
+            </label>
+          </div>
+          <div class="tabla-scroll">
+            <table class="tabla" id="tabla-pedidos">
+              <thead><tr><th>Código</th><th>Fecha</th><th>Cliente</th><th>Detalle</th><th>Entrega</th><th>Total</th><th>Estado</th><th>Acciones</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-fila">
+      <div><strong>Hankanti</strong> · Panel interno</div>
+      <div class="pie-legal"><span id="modo"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
